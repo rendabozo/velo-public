@@ -2,7 +2,7 @@
 
 **A fast Windows music player built for offline-first local libraries, streaming integration, and clean sound control.**
 
-[![Latest Release](https://img.shields.io/github/v/release/=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
 ## Latest Release: v1.0.21 (Public)
