@@ -1,7 +1,7 @@
 {
     "publishedAt":  "2026-11-29",
     "channel":  "Public",
-    "version":  "1.0.21",
-    "downloadUrl":  "https://github.com/rendabozo/velo-public/releases/download/v1.0.21/VeloBetaSetup.exe",
-    "notes":  "What\u0027s New in This Release\rSeamless Pause \u0026 Resume: Fixed an issue where resuming a paused track restarted playback from 0:00. Tracks now continue from the exact timestamp where they were paused.\r\rLive Timeline Sync on DSP Changes: Fixed the progress bar and elapsed timer freezing at the old position when changing sampling rates or audio processing modes mid-track.\r\rImproved Audio Output Stability: Added safeguards during audio engine reinitialization and track transitions to prevent playback interruptions.\r\rUI \u0026 Branding Cleanup: Standardized all interface labels and internal identifiers for a clean, standalone experience."
+    "version":  "1.0.22",
+    "downloadUrl":  "https://github.com/rendabozo/velo-public/releases/download/v1.0.22/VeloBetaSetup.exe",
+    "notes":  "fixed bug, performance update"
 }
