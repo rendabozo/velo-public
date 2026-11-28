@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.0.22 (Public)
+## Latest Release: v1.0.23 (Public)
 
-- **Release Notes:** fixed bug, performance update
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.22)
+- **Release Notes:** fixed bug, performance update, added brand new logo
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.23)
 
 ## Why Velo?
 
