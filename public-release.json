@@ -3,5 +3,5 @@
     "channel":  "Public",
     "version":  "1.0.4",
     "downloadUrl":  "https://github.com/rendabozo/velo-public/releases/download/v1.0.4/VeloBetaSetup.exe",
-    "notes":  "Bug fixes, audio polish, and performance improvements."
+    "notes":  "What\u0027s New in This Update\r\rSingle-instance window behavior: Launching Velo while it is already open or minimized now brings the existing window back to the front instead of opening duplicate instances.\r\rClean fresh-start reset: Public installations start cleanly with your own local state and account session rather than carrying over prior session data.\r\rStability \u0026 polish: Continued general reliability and playback refinements.\r\rNotes: Local music files work offline; internet access is only required for checking/installing updates or streaming/connecting Spotify."
 }
