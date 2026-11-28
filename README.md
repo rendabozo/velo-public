@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.0.21 (Public)
+## Latest Release: v1.0.22 (Public)
 
-- **Release Notes:** What's New in This ReleaseSeamless Pause & Resume: Fixed an issue where resuming a paused track restarted playback from 0:00. Tracks now continue from the exact timestamp where they were paused.Live Timeline Sync on DSP Changes: Fixed the progress bar and elapsed timer freezing at the old position when changing sampling rates or audio processing modes mid-track.Improved Audio Output Stability: Added safeguards during audio engine reinitialization and track transitions to prevent playback interruptions.UI & Branding Cleanup: Standardized all interface labels and internal identifiers for a clean, standalone experience.
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.21)
+- **Release Notes:** fixed bug, performance update
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.22)
 
 ## Why Velo?
 
