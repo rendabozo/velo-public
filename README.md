@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.0.22 (Public)
+## Latest Release: v1.0.23 (Public)
 
-- **Release Notes:** Velo v1.0.22- Added the brand new Velo logo and updated app/window branding- Added a 'What's New' view below Settings showing release notes and README details for the active version- Fixed version pill & title accuracy and improved update channel reliability and performance
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.22)
+- **Release Notes:** Velo v1.0.23 — Public Release NotesBento Library Layout & Host PolishRebuilt the library view with a structured three-column bento layout (left search and navigation rail, center header and track list, and right summary, highlights, and bridge cards) using a dark violet-indigo palette.Placed catalog search controls on the left side of the search input while keeping existing library tabs, selectors, sync actions, and playback controls working as before.Removed extra outer borders and background glass overlap behind the active view, and added bottom list padding so scrolled rows end cleanly above the playback bar.Kept the right-hand queue and lyrics panel collapsed while viewing this layout so cards have full space without overlapping panels.
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.23)
 
 ## Why Velo?
 
