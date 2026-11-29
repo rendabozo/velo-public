@@ -3,5 +3,5 @@
     "channel":  "Public",
     "version":  "1.0.22",
     "downloadUrl":  "https://github.com/rendabozo/velo-public/releases/download/v1.0.22/VeloBetaSetup.exe",
-    "notes":  "Velo v1.0.22 - Brand new logo, What\u0027s New page, and update fixes"
+    "notes":  "Velo v1.0.22\r\r- Added the brand new Velo logo and updated app/window branding\r- Added a \u0027What\u0027s New\u0027 view below Settings showing release notes and README details for the active version\r- Fixed version pill \u0026 title accuracy and improved update channel reliability and performance"
 }
