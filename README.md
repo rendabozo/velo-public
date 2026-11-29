@@ -7,7 +7,7 @@
 
 ## Latest Release: v1.0.22 (Public)
 
-- **Release Notes:** fixed bug, performance update, added brand new logo
+- **Release Notes:** Velo v1.0.22 - Brand new logo, What's New page, and update fixes
 - **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.22)
 
 ## Why Velo?
