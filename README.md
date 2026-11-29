@@ -7,7 +7,7 @@
 
 ## Latest Release: v1.0.22 (Public)
 
-- **Release Notes:** Velo v1.0.22 - Brand new logo, What's New page, and update fixes
+- **Release Notes:** Velo v1.0.22- Added the brand new Velo logo and updated app/window branding- Added a 'What's New' view below Settings showing release notes and README details for the active version- Fixed version pill & title accuracy and improved update channel reliability and performance
 - **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.22)
 
 ## Why Velo?
