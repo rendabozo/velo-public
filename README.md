@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.0.26 (Public)
+## Latest Release: v1.0.27 (Public)
 
-- **Release Notes:** ## Velo v1.0.26### What's New* **Privacy & Data Sharing Controls:** Added a new **Privacy & Data Sharing** section in **Settings** with two independent opt-in toggles—**Share Usage Analytics** and **Send Diagnostic Reports**—both disabled by default.* **Clear Sharing Status & Transparency:** Added live status badges (`Enabled` / `Disabled`), a side-by-side breakdown of what is and is never collected, and an in-app **Privacy Information** overview.* **Instant Opt-Out & Data Deletion:** Turning either option off immediately stops future collection and cancels pending transmissions. Added a **Delete My Shared Data** button to withdraw consent and remove previously shared records at any time.### Privacy & Architecture Improvements* **Backend Consent Verification:** Optional analytics and diagnostic events are independently verified against your saved consent state on the backend before being accepted, with audit logging for consent changes.* **Sanitized Diagnostics:** Crash and error reports automatically strip local user file paths, emails, passwords, and authentication tokens before leaving your device.
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.26)
+- **Release Notes:** ## Velo v1.0.27### What's New & Fixed* **Live Cloud Telemetry & Diagnostics Connection:** Connected the optional **Privacy & Data Sharing** system to Velo's dedicated cloud endpoint so opted-in usage analytics and diagnostic reports sync reliably from any device without local server errors.* **Cleaner Offline Status Feedback:** Replaced technical local socket error messages in **Settings → Privacy & Data Sharing** with clean device-saved feedback when offline.* **Public Release Build Stability:** Fixed a build configuration conflict during Public update packaging so future releases compile and publish cleanly.
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.27)
 
 ## Why Velo?
 
