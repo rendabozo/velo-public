@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.0.27 (Public)
+## Latest Release: v1.1.0 (Public)
 
-- **Release Notes:** ## Velo v1.0.27### What's New & Fixed* **Live Cloud Telemetry & Diagnostics Connection:** Connected the optional **Privacy & Data Sharing** system to Velo's dedicated cloud endpoint so opted-in usage analytics and diagnostic reports sync reliably from any device without local server errors.* **Cleaner Offline Status Feedback:** Replaced technical local socket error messages in **Settings → Privacy & Data Sharing** with clean device-saved feedback when offline.* **Public Release Build Stability:** Fixed a build configuration conflict during Public update packaging so future releases compile and publish cleanly.
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.0.27)
+- **Release Notes:** ## Velo v1.1.0### What's New & Improved* **First-Boot & Update Privacy Prompt:** Added a one-time welcome dialog on first launch—and once per new update—so you can easily review and choose your **Anonymous Usage Analytics** and **Diagnostic Reports** preferences right away (both remain off unless you opt in).* **Live Cloud Telemetry & Diagnostics:** Connected Velo's optional privacy and diagnostics pipeline to a dedicated, always-on cloud backend for reliable syncing across all devices.* **Cleaner Offline Status Feedback:** Replaced technical local socket error messages in **Settings → Privacy & Data Sharing** with clear, device-saved status indicators when offline.* **Release Build Improvements:** Resolved Public channel build configuration conflicts so future updates package and install smoothly.
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.1.0)
 
 ## Why Velo?
 
