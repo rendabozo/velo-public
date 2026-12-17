@@ -5,10 +5,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/rendabozo/velo-public?label=Velo%20Beta)](https://github.com/rendabozo/velo-public/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)](#requirements)
 
-## Latest Release: v1.1.0 (Public)
+## Latest Release: v1.1.1 (Public)
 
-- **Release Notes:** ## Velo v1.1.0### What's New & Improved* **First-Boot & Update Privacy Prompt:** Added a one-time welcome dialog on first launch—and once per new update—so you can easily review and choose your **Anonymous Usage Analytics** and **Diagnostic Reports** preferences right away (both remain off unless you opt in).* **Live Cloud Telemetry & Diagnostics:** Connected Velo's optional privacy and diagnostics pipeline to a dedicated, always-on cloud backend for reliable syncing across all devices.* **Cleaner Offline Status Feedback:** Replaced technical local socket error messages in **Settings → Privacy & Data Sharing** with clear, device-saved status indicators when offline.* **Release Build Improvements:** Resolved Public channel build configuration conflicts so future updates package and install smoothly.
-- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.1.0)
+- **Release Notes:** ## Velo v1.1.1### What's New & Improved* **Optional System & Performance Diagnostics:** For users who opt into **Diagnostic Reports**, Velo now collects anonymous hardware, OS, display, and app performance metrics (such as startup time, memory usage, and UI responsiveness) to help spot bottlenecks and improve stability across different setups.* **Smarter Crash Diagnostics:** Crash reports now pair sanitized error details with basic system context (only when diagnostic sharing is enabled), making it much easier to track down and fix recurring playback, audio engine, or UI issues.* **Privacy-Safe Approximate Region Insights:** For users who opt into **Anonymous Usage Analytics**, Velo now derives approximate country, region, and time zone information using privacy-conscious IP lookup—raw IP addresses are never stored, and GPS or precise physical location data is never collected.* **Full Privacy & Deletion Controls:** All usage analytics and diagnostic reports remain off unless you explicitly opt in under **Settings → Privacy & Data Sharing**, and choosing **Delete My Shared Data** immediately erases all shared usage events, crash reports, system profiles, and approximate location records.
+- **Download:** [VeloBetaSetup.exe](https://github.com/rendabozo/velo-public/releases/tag/v1.1.1)
 
 ## Why Velo?
 
